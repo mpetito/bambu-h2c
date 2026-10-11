@@ -39,11 +39,11 @@
     ],
     "name": "3DF PCTG Pro - 0.20mm Standard @BBL H2C",
     "outer_wall_acceleration": [
-        "2500",
-        "2500",
+        "1000",
+        "1500",
         "nil",
-        "2500",
-        "2500"
+        "1000",
+        "1500"
     ],
     "outer_wall_speed": [
         "100",
@@ -67,7 +67,7 @@
         "Direct Drive High Flow"
     ],
     "print_settings_id": "3DF PCTG Pro - 0.20mm Standard @BBL H2C",
-    "process_notes": "Updated by John Schneider on 1/10/26 @ 5:33pm\nUpdated 10/11/26: High Flow nozzle limits for PCTG (otherwise inherits 8000 accel / 500-600 mm/s system HF defaults)\nUpdated 10/11/26: HF outer wall 150 -> 125 mm/s (~60% of 16 mm3/s, same ratio as 3D Fuel's Standard slot)",
+    "process_notes": "Updated by John Schneider on 1/10/26 @ 5:33pm\nUpdated 10/11/26: High Flow nozzle limits for PCTG (otherwise inherits 8000 accel / 500-600 mm/s system HF defaults)\nUpdated 10/11/26: HF outer wall 150 -> 125 mm/s (~60% of 16 mm3/s, same ratio as 3D Fuel's Standard slot)\nUpdated 10/11/26: outer wall accel capped at default accel (Standard 2500 -> 1000, HF 2500 -> 1500)",
     "sparse_infill_pattern": "cubic",
     "sparse_infill_speed": [
         "250",
