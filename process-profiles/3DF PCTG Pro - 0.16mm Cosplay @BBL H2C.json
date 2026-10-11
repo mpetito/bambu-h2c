@@ -1,0 +1,82 @@
+{
+    "default_acceleration": [
+        "2000",
+        "2000",
+        "2000",
+        "2000",
+        "2000"
+    ],
+    "from": "User",
+    "inherits": "0.16mm High Quality @BBL H2C",
+    "initial_layer_travel_acceleration": [
+        "3000",
+        "3000",
+        "3000",
+        "3000",
+        "3000"
+    ],
+    "inner_wall_speed": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+    ],
+    "name": "3DF PCTG Pro - 0.16mm Cosplay @BBL H2C",
+    "outer_wall_acceleration": [
+        "1500",
+        "1500",
+        "1500",
+        "1500",
+        "1500"
+    ],
+    "outer_wall_speed": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+    ],
+    "print_extruder_id": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "2"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive E3D High Flow",
+        "Direct Drive Standard",
+        "Direct Drive High Flow"
+    ],
+    "print_settings_id": "3DF PCTG Pro - 0.16mm Cosplay @BBL H2C",
+    "process_notes": "Created 10/11/26: outer wall surface quality for cosplay props, 3D-Fuel PCTG Pro, Standard 0.4 nozzle preferred.\n- Outer wall 70 mm/s (4.3 mm3/s), inner wall 100 mm/s (6.7 mm3/s): ~1.5x flow step into the outer wall (parent: 2.7x)\n- Outer wall accel 1500 below 2000 default; top surface 100 mm/s @ 1000\n- 3 walls, Arachne, inner-outer-inner; cubic infill (less PCTG nozzle scraping)\n- Try seam_slope_type (scarf seam) on a test piece before relying on it",
+    "sparse_infill_pattern": "cubic",
+    "top_surface_acceleration": [
+        "1000",
+        "1000",
+        "1000",
+        "1000",
+        "1000"
+    ],
+    "top_surface_speed": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+    ],
+    "travel_acceleration": [
+        "5000",
+        "5000",
+        "5000",
+        "5000",
+        "5000"
+    ],
+    "version": "2.4.0.10",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "wall_sequence": "inner-outer-inner wall"
+}
