@@ -1,50 +1,59 @@
 {
     "default_acceleration": [
         "1000",
-        "1500",
+        "nil",
+        "nil",
         "1000",
-        "1500"
+        "nil"
     ],
+    "enable_arc_fitting": "0",
     "from": "User",
     "gap_infill_speed": [
         "150",
-        "200",
+        "nil",
+        "nil",
         "150",
-        "200"
+        "nil"
     ],
     "inherits": "0.20mm Standard @BBL H2C",
     "initial_layer_travel_acceleration": [
         "3000",
+        "nil",
+        "nil",
         "3000",
-        "3000",
-        "3000"
+        "nil"
     ],
     "inner_wall_speed": [
         "200",
-        "250",
+        "nil",
+        "nil",
         "200",
-        "250"
+        "nil"
     ],
     "internal_solid_infill_speed": [
         "200",
-        "250",
+        "nil",
+        "nil",
         "200",
-        "250"
+        "nil"
     ],
     "name": "3DF PCTG Pro - 0.20mm Standard @BBL H2C",
     "outer_wall_acceleration": [
         "2500",
+        "nil",
+        "nil",
         "2500",
-        "2500",
-        "2500"
+        "nil"
     ],
     "outer_wall_speed": [
         "100",
-        "150",
+        "nil",
+        "nil",
         "100",
-        "150"
+        "nil"
     ],
     "print_extruder_id": [
+        "1",
         "1",
         "1",
         "2",
@@ -53,29 +62,34 @@
     "print_extruder_variant": [
         "Direct Drive Standard",
         "Direct Drive High Flow",
+        "Direct Drive E3D High Flow",
         "Direct Drive Standard",
         "Direct Drive High Flow"
     ],
     "print_settings_id": "3DF PCTG Pro - 0.20mm Standard @BBL H2C",
-    "process_notes": "Updated 3/14/26: Added HF nozzle variant with PCTG-appropriate speed/accel limits",
+    "process_notes": "Updated by John Schneider on 1/10/26 @ 5:33pm",
     "sparse_infill_pattern": "cubic",
     "sparse_infill_speed": [
         "250",
-        "400",
+        "nil",
+        "nil",
         "250",
-        "400"
+        "nil"
     ],
     "top_surface_acceleration": [
         "1000",
+        "nil",
+        "nil",
         "1000",
-        "1000",
-        "1000"
+        "nil"
     ],
     "travel_acceleration": [
         "5000",
+        "nil",
+        "nil",
         "5000",
-        "5000",
-        "5000"
+        "nil"
     ],
-    "version": "2.4.0.10"
+    "version": "2.4.0.10",
+    "wall_generator": "arachne"
 }
