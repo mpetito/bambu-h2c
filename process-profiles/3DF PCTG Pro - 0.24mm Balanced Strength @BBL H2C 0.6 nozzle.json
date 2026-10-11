@@ -39,10 +39,10 @@
         "2500"
     ],
     "outer_wall_speed": [
-        "100",
-        "150",
-        "100",
-        "150"
+        "70",
+        "90",
+        "70",
+        "90"
     ],
     "print_extruder_id": [
         "1",
@@ -57,7 +57,7 @@
         "Direct Drive High Flow"
     ],
     "print_settings_id": "3DF PCTG Pro - 0.24mm Balanced Strength @BBL H2C 0.6 nozzle",
-    "process_notes": "Updated 3/14/26: Added HF nozzle variant with PCTG-appropriate speed/accel limits",
+    "process_notes": "Updated 3/14/26: Added HF nozzle variant with PCTG-appropriate speed/accel limits\nUpdated 10/11/26: outer wall rescaled for 0.6 lines (~60% of 16/20 mm3/s): 100/150 -> 70/90 mm/s",
     "sparse_infill_pattern": "cubic",
     "sparse_infill_speed": [
         "250",
