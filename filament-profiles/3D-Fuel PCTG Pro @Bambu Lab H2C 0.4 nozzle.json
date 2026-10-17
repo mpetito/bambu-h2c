@@ -192,7 +192,7 @@
     "filament_minimal_purge_on_wipe_tower": [
         "15"
     ],
-    "filament_notes": "Updated by John Schneider on 1/29/26 @ 4:16pm\n- Changed adhesiveness category from '0' to '300'\n\nUpdated by John Schneider on 1/29/26 @ 5:00pm\n- Changed Standard Flow volumetric max from 10 to 16\n\nUpdated by John Schneider on 2/4/26 @ 5:59pm\n- Increased minimum print speed (in cooling) from 15 to 20 mm/s\n\nUpdated by John Schneider on 3/16/26 @ 8:32am\n- Flow Rate: 0.97 -> 0.98\n\nUpdated by John Schneider on 3/18/26 @ 2:42pm\n- Min fan speed: 10 -> 0%\n- Max fan speed: 50 -> 20%\n- Keep fan always on: Uncheck\n- Min print speed: 20 -> 15 mm/s\n- Cooling overhang threshold: 10 -> 95%\n- Fan speed for overhangs: 90 -> 70%\n\nUpdated by John Schneider on 3/18/26 @ 5:30pm\n- Temp: 270 ->275C\n- Max volumetric: 13 -> 12\n- Fan speed for overhangs: 70 -> 50%\n\nUpdated 3/18/26 @ 8:38pm\n- Chamber Temp: 0 -> 45C\n\nUpdated 4/28/26 @ 1:56pm\n- Metal stickiness: High",
+    "filament_notes": "Updated by John Schneider on 1/29/26 @ 4:16pm\n- Changed adhesiveness category from '0' to '300'\n\nUpdated by John Schneider on 1/29/26 @ 5:00pm\n- Changed Standard Flow volumetric max from 10 to 16\n\nUpdated by John Schneider on 2/4/26 @ 5:59pm\n- Increased minimum print speed (in cooling) from 15 to 20 mm/s\n\nUpdated by John Schneider on 3/16/26 @ 8:32am\n- Flow Rate: 0.97 -> 0.98\n\nUpdated by John Schneider on 3/18/26 @ 2:42pm\n- Min fan speed: 10 -> 0%\n- Max fan speed: 50 -> 20%\n- Keep fan always on: Uncheck\n- Min print speed: 20 -> 15 mm/s\n- Cooling overhang threshold: 10 -> 95%\n- Fan speed for overhangs: 90 -> 70%\n\nUpdated by John Schneider on 3/18/26 @ 5:30pm\n- Temp: 270 ->275C\n- Max volumetric: 13 -> 12\n- Fan speed for overhangs: 70 -> 50%\n\nUpdated 3/18/26 @ 8:38pm\n- Chamber Temp: 0 -> 45C\n\nUpdated 4/28/26 @ 1:56pm\n- Metal stickiness: High\n\nUpdated by Michael Petito on 10/17/26 (cosplay wall tuning, Standard 0.4 nozzle)\n- Temp (Standard Flow): 275 -> 270C, initial layer too. About half the melt-residence specks on slow sections of a vase-mode flow test; HF slot was already 270 (Tests 6-7)\n- Retraction: 0.4 -> 0.8 mm, both slots (the H2C printer default). Retraction tower 0.2-1.6 mm was nearly string-free throughout with the cleanest seam line near 0.8; on the test piece it removed the seam blobs and smoothed the scarf band (Tests 10-11)\n- Pairs with the 3DF PCTG Pro - 0.16mm Cosplay process. Strings and tiny wall voids seen once traced to PCTG build-up on the nozzle tip, not moisture: clean the tip before long prints (Tests 9-11)",
     "filament_overhang_1_4_speed": [
         "0",
         "0"
@@ -271,8 +271,8 @@
         "nil"
     ],
     "filament_retraction_length": [
-        "0.4",
-        "0.4"
+        "0.8",
+        "0.8"
     ],
     "filament_retraction_minimum_travel": [
         "nil",
@@ -393,11 +393,11 @@
         "0"
     ],
     "nozzle_temperature": [
-        "275",
+        "270",
         "270"
     ],
     "nozzle_temperature_initial_layer": [
-        "275",
+        "270",
         "270"
     ],
     "nozzle_temperature_range_high": [
