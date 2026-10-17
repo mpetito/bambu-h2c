@@ -1,4 +1,5 @@
 {
+    "avoid_crossing_wall_includes_support": "1",
     "default_acceleration": [
         "2000",
         "2000",
@@ -6,7 +7,9 @@
         "2000",
         "2000"
     ],
+    "enable_arc_fitting": "0",
     "from": "User",
+    "infill_wall_overlap": "10%",
     "inherits": "0.16mm High Quality @BBL H2C",
     "initial_layer_travel_acceleration": [
         "3000",
@@ -22,6 +25,7 @@
         "100",
         "100"
     ],
+    "max_travel_detour_distance": "35%",
     "name": "3DF PCTG Pro - 0.16mm Cosplay @BBL H2C",
     "outer_wall_acceleration": [
         "1500",
@@ -31,12 +35,13 @@
         "1500"
     ],
     "outer_wall_speed": [
-        "70",
-        "70",
-        "70",
-        "70",
-        "70"
+        "50",
+        "50",
+        "50",
+        "50",
+        "50"
     ],
+    "override_filament_scarf_seam_setting": "1",
     "print_extruder_id": [
         "1",
         "1",
@@ -52,8 +57,15 @@
         "Direct Drive High Flow"
     ],
     "print_settings_id": "3DF PCTG Pro - 0.16mm Cosplay @BBL H2C",
-    "process_notes": "Created 10/11/26: outer wall surface quality for cosplay props, 3D-Fuel PCTG Pro, Standard 0.4 nozzle preferred.\n- Outer wall 70 mm/s (4.3 mm3/s), inner wall 100 mm/s (6.7 mm3/s): ~1.5x flow step into the outer wall (parent: 2.7x)\n- Outer wall accel 1500 below 2000 default; top surface 100 mm/s @ 1000\n- 3 walls, Arachne, inner-outer-inner; cubic infill (less PCTG nozzle scraping)\n- Try seam_slope_type (scarf seam) on a test piece before relying on it",
-    "sparse_infill_pattern": "cubic",
+    "process_notes": "Created 10/11/26: outer wall surface quality for cosplay props, 3D-Fuel PCTG Pro, Standard 0.4 nozzle. Tuned 10/11-10/17/26 on a flat/dome test piece and test cylinders (Tests 1-12).\n- Outer wall 50 mm/s (3.4 mm3/s) in every nozzle slot, inner wall 100, top surface 100 @ 1000; outer wall accel 1500 under the 2000 default. 70 -> 50 removed the flow jumps at bridge and overhang edges (Test 8). Only the Standard 0.4 nozzle was printed; HF slots carry the same value untested.\n- Smooth coefficient 4 -> 1: longer speed ramps into and out of overhang bands (Test 8).\n- 3 walls, Arachne, inner-outer-inner. Precise wall off: ignored with this wall order. Sparse infill: parent gyroid at 12%; infill/wall overlap 15% -> 10% against infill show-through (Test 8).\n- Scarf seam Contour, 10 mm, start height 20%, seam Back, override filament scarf setting on. 10 mm beat 20/30 mm (Test 2) and 6 mm (Test 9). Start 30% beat 10% on feel (Test 3); 50% made the start bump worse (Test 9); 20% took it from 0.05-0.08 mm to under 0.05 mm by calipers (Test 12). Scarf slope gap 20% measured the same but added a ridge part-way along the scarf; left at 0.\n- Avoid crossing walls on, 35% max detour, with Auto lift in the filament: removed the zit rows that spiral lifts left after crossing walls (Tests 3-4). Seam placement away from overhangs on.\n- Pairs with 3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle at 270 C and retraction 0.8 mm (Tests 7, 10, 11). Clean the nozzle tip before long prints: PCTG build-up on the tip caused random strings and tiny wall voids (Tests 9, 11).",
+    "reduce_crossing_wall": "1",
+    "seam_placement_away_from_overhangs": "1",
+    "seam_slope_start_height": "20%",
+    "seam_slope_type": "external",
+    "skeleton_infill_density": "12%",
+    "skin_infill_density": "12%",
+    "smooth_coefficient": "1",
+    "sparse_infill_density": "12%",
     "top_surface_acceleration": [
         "1000",
         "1000",
