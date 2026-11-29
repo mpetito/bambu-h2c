@@ -1,0 +1,137 @@
+{
+    "default_acceleration": [
+        "1000",
+        "1500",
+        "nil",
+        "1000",
+        "1500"
+    ],
+    "enable_arc_fitting": "0",
+    "from": "User",
+    "gap_infill_speed": [
+        "150",
+        "200",
+        "nil",
+        "150",
+        "200"
+    ],
+    "inherits": "0.20mm Standard @BBL H2C",
+    "initial_layer_travel_acceleration": [
+        "3000",
+        "3000",
+        "nil",
+        "3000",
+        "3000"
+    ],
+    "inner_wall_speed": [
+        "200",
+        "250",
+        "nil",
+        "200",
+        "250"
+    ],
+    "internal_solid_infill_speed": [
+        "200",
+        "250",
+        "nil",
+        "200",
+        "250"
+    ],
+    "name": "3DF PCTG Pro - 0.20mm Standard @BBL H2C",
+    "outer_wall_acceleration": [
+        "1000",
+        "1500",
+        "nil",
+        "1000",
+        "1500"
+    ],
+    "outer_wall_speed": [
+        "100",
+        "110",
+        "nil",
+        "100",
+        "110"
+    ],
+    "print_extruder_id": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "2"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive E3D High Flow",
+        "Direct Drive Standard",
+        "Direct Drive High Flow"
+    ],
+    "print_settings_id": "3DF PCTG Pro - 0.20mm Standard @BBL H2C",
+    "process_notes": "Updated by John Schneider on 1/10/26 @ 5:33pm\nUpdated 10/11/26: High Flow nozzle limits for PCTG (otherwise inherits 8000 accel / 500-600 mm/s system HF defaults)\nUpdated 10/11/26: HF outer wall 150 -> 125 mm/s (~60% of 16 mm3/s, same ratio as 3D Fuel's Standard slot)\nUpdated 10/11/26: outer wall accel capped at default accel (Standard 2500 -> 1000, HF 2500 -> 1500)\nUpdated 11/29/26: HF outer wall 125 -> 110 mm/s. 3D Fuel's 11/28/26 filament cut max volumetric to 10 (Standard) / 11 (HF) mm3/s; their Standard 100 mm/s outer wall is ~7.5 mm3/s, 75% of 10, and 110 mm/s puts HF at the same 75% of 11\n\nOrca: overhang and bridge speeds copied from 3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle. In Bambu Studio that filament overrides the process overhang speeds (override_process_overhang_speed); Orca has no filament overhang speeds, so they are set here. Its 100% overhang speed (filament_overhang_totally_speed) has no Orca equivalent.",
+    "sparse_infill_pattern": "cubic",
+    "sparse_infill_speed": [
+        "250",
+        "400",
+        "nil",
+        "250",
+        "400"
+    ],
+    "top_surface_acceleration": [
+        "1000",
+        "1000",
+        "nil",
+        "1000",
+        "1000"
+    ],
+    "travel_acceleration": [
+        "5000",
+        "5000",
+        "nil",
+        "5000",
+        "5000"
+    ],
+    "version": "2.4.0.10",
+    "wall_generator": "arachne",
+    "enable_overhang_speed": [
+        "1",
+        "1",
+        "nil",
+        "1",
+        "1"
+    ],
+    "overhang_1_4_speed": [
+        "0",
+        "0",
+        "nil",
+        "0",
+        "0"
+    ],
+    "overhang_2_4_speed": [
+        "50",
+        "50",
+        "nil",
+        "50",
+        "50"
+    ],
+    "overhang_3_4_speed": [
+        "30",
+        "30",
+        "nil",
+        "30",
+        "30"
+    ],
+    "overhang_4_4_speed": [
+        "15",
+        "15",
+        "nil",
+        "15",
+        "15"
+    ],
+    "bridge_speed": [
+        "25",
+        "25",
+        "nil",
+        "25",
+        "25"
+    ]
+}

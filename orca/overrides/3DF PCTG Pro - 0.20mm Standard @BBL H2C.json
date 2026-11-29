@@ -1,0 +1,11 @@
+{
+    "reason": "overhang and bridge speeds copied from 3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle. In Bambu Studio that filament overrides the process overhang speeds (override_process_overhang_speed); Orca has no filament overhang speeds, so they are set here. Its 100% overhang speed (filament_overhang_totally_speed) has no Orca equivalent.",
+    "settings": {
+        "enable_overhang_speed": { "filament": "3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle", "key": "filament_enable_overhang_speed" },
+        "overhang_1_4_speed": { "filament": "3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle", "key": "filament_overhang_1_4_speed" },
+        "overhang_2_4_speed": { "filament": "3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle", "key": "filament_overhang_2_4_speed" },
+        "overhang_3_4_speed": { "filament": "3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle", "key": "filament_overhang_3_4_speed" },
+        "overhang_4_4_speed": { "filament": "3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle", "key": "filament_overhang_4_4_speed" },
+        "bridge_speed": { "filament": "3D-Fuel PCTG Pro @Bambu Lab H2C 0.4 nozzle", "key": "filament_bridge_speed" }
+    }
+}
