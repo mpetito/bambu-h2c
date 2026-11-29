@@ -84,5 +84,6 @@
         "5000"
     ],
     "version": "2.4.0.10",
-    "wall_generator": "arachne"
+    "wall_generator": "arachne",
+    "notes": "Updated 3/14/26: Added HF nozzle variant with PCTG-appropriate speed/accel limits\nUpdated 10/11/26: outer wall rescaled for 0.6 lines (~60% of 16/20 mm3/s): 100/150 -> 70/90 mm/s\nUpdated 10/11/26: outer wall accel capped at default accel (Standard 2500 -> 1000, HF 2500 -> 1500)"
 }

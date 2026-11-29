@@ -1,7 +1,8 @@
 // Generates the OrcaSlicer profile set in orca/ from the Bambu Studio profiles.
 //
-// Bambu Studio stays the source of truth. Each profile is copied as-is: Orca 2.5.3 drops
-// settings it does not recognize when it loads a profile (PrintConfigDef::handle_legacy).
+// Bambu Studio stays the source of truth. Each profile is copied as-is, plus process notes
+// under Orca's "notes" key: Orca 2.5.3 drops settings it does not recognize when it loads
+// a profile (PrintConfigDef::handle_legacy; confirmed on import).
 // Orca-only differences live in orca/overrides/<profile file name>, applied after the copy:
 //
 //   { "reason": "why, appended to the profile's notes",
@@ -20,7 +21,8 @@ import path from "node:path";
 const root = path.resolve(import.meta.dirname, "..");
 const kinds = [
   { dir: "filament-profiles", notes: "filament_notes", variants: "filament_extruder_variant" },
-  { dir: "process-profiles", notes: "process_notes", variants: "print_extruder_variant" },
+  // Orca reads process notes from "notes" and drops Bambu's "process_notes".
+  { dir: "process-profiles", notes: "process_notes", orcaNotes: "notes", variants: "print_extruder_variant" },
 ];
 const overridesDir = path.join(root, "orca", "overrides");
 
@@ -44,21 +46,20 @@ for (const kind of kinds) {
   fs.mkdirSync(outDir, { recursive: true });
 
   for (const file of fs.readdirSync(path.join(root, kind.dir)).filter((f) => f.endsWith(".json"))) {
-    const source = path.join(root, kind.dir, file);
+    const profile = readJson(path.join(root, kind.dir, file));
+    let notes = profile[kind.notes];
     const overrideFile = path.join(overridesDir, file);
-    if (!fs.existsSync(overrideFile)) {
-      fs.copyFileSync(source, path.join(outDir, file));
-      continue;
+    if (fs.existsSync(overrideFile)) {
+      used.add(file);
+      const { reason, settings } = readJson(overrideFile);
+      for (const [key, value] of Object.entries(settings)) {
+        // A key the Bambu profile already sets would hide later Bambu tweaks to it.
+        if (key in profile) console.warn(`warning: ${file}: override replaces Bambu value of ${key}`);
+        profile[key] = resolve(value, profile[kind.variants]);
+      }
+      notes = `${notes ?? ""}\n\nOrca: ${reason}`.trimStart();
     }
-    used.add(file);
-    const profile = readJson(source);
-    const { reason, settings } = readJson(overrideFile);
-    for (const [key, value] of Object.entries(settings)) {
-      // A key the Bambu profile already sets would hide later Bambu tweaks to it.
-      if (key in profile) console.warn(`warning: ${file}: override replaces Bambu value of ${key}`);
-      profile[key] = resolve(value, profile[kind.variants]);
-    }
-    profile[kind.notes] = `${profile[kind.notes] ?? ""}\n\nOrca: ${reason}`.trimStart();
+    if (notes !== undefined) profile[kind.orcaNotes ?? kind.notes] = notes;
     fs.writeFileSync(path.join(outDir, file), `${JSON.stringify(profile, null, 4)}\n`);
   }
 }

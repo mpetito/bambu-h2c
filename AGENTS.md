@@ -32,7 +32,8 @@ Installed user presets live in `%APPDATA%\BambuStudio\user\<user_id>\{filament\b
 - Sync a vendor release as its own commit ("latest official"), copying the installed JSON verbatim; then re-apply our tweaks in a separate commit.
 - Note the reason for a tweak in the preset's notes field (`filament_notes` / `process_notes`) and in the commit message.
 - After any change to `filament-profiles/`, `process-profiles/` or `orca/overrides/`, run `node scripts/to-orca.mjs` and commit the regenerated `orca/` files in the same commit.
-- Tune in Bambu Studio. A setting that Orca lacks or keeps elsewhere goes in `orca/overrides/`, with its reason; the script appends the reason to the Orca preset's notes. Orca drops settings it does not recognize (from Orca 2.5.3 source, `PrintConfigDef::handle_legacy`; Orca docs are silent; to be confirmed on the first import), so check a vendor sync's diff for Bambu-only features that change prints (as `override_process_overhang_speed` did).
+- Tune in Bambu Studio. A setting that Orca lacks or keeps elsewhere goes in `orca/overrides/`, with its reason; the script appends the reason to the Orca preset's notes. Orca drops settings it does not recognize on import (confirmed with Orca 2.5.3), so check a vendor sync's diff for Bambu-only features that change prints (as `override_process_overhang_speed` did).
+- Orca keeps a single `slow_down_min_speed` where Bambu Studio has one per nozzle (it keeps the first). Orca saves only values that differ from the parent preset, so `nil` in its saved copy means "same as parent".
 - When Orca updates, check its H2C parent presets' variant slot layout (OrcaSlicer repo, `resources/profiles/BBL/process/`, at the release tag) before re-importing. Verified matching at Orca 2.5.3.
 - Python is not installed; use `node` for JSON inspection.
 
